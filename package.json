@@ -1,0 +1,28 @@
+{
+  "name": "milk-dairy-production-management-system",
+  "version": "1.0.0",
+  "description": "A complete DBMS Project on Milk Dairy Production Management System",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "dbms",
+    "project",
+    "milk",
+    "dairy",
+    "production",
+    "mysql",
+    "sqlite"
+  ],
+  "author": "Senior Full-Stack Developer",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "mysql2": "^3.9.7",
+    "sqlite3": "^5.1.7"
+  }
+}
